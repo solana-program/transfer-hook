@@ -311,4 +311,24 @@ mod test {
         let unpacked = TransferHookInstruction::unpack(&expect).unwrap();
         assert_eq!(unpacked, check);
     }
+
+    #[test]
+    fn unpack_rejects_list_length_past_end_of_data() {
+        let discriminators: [&[u8]; 2] = [
+            InitializeExtraAccountMetaListInstruction::SPL_DISCRIMINATOR_SLICE,
+            UpdateExtraAccountMetaListInstruction::SPL_DISCRIMINATOR_SLICE,
+        ];
+        for discriminator in discriminators {
+            for len in [0xEBEB_EBEBu32, u32::MAX, 1, 2] {
+                let mut data = discriminator.to_vec();
+                data.extend_from_slice(&len.to_le_bytes());
+                // At most one byte short of a single `ExtraAccountMeta`.
+                data.extend_from_slice(&[0u8; 34]);
+                assert!(
+                    TransferHookInstruction::unpack(&data).is_err(),
+                    "length {len:#x}",
+                );
+            }
+        }
+    }
 }
