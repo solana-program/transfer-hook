@@ -314,8 +314,6 @@ mod test {
 
     #[test]
     fn unpack_rejects_list_length_past_end_of_data() {
-        // A length prefix far larger than the data that follows must return
-        // an error, not panic (see #24).
         let discriminators: [&[u8]; 2] = [
             InitializeExtraAccountMetaListInstruction::SPL_DISCRIMINATOR_SLICE,
             UpdateExtraAccountMetaListInstruction::SPL_DISCRIMINATOR_SLICE,
