@@ -10384,9 +10384,9 @@ dependencies = [
 
 [[package]]
 name = "spl-list-view"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63e598e5d5f99fcc4ff25c4677465743a9b2d7e42fcc9492b982f04fbefab792"
+checksum = "ce98a951aec2726faf4314be8fb1836260c0063b71884fd8451026e4fd247ea8"
 dependencies = [
  "bytemuck",
  "num-derive 0.4.2",
