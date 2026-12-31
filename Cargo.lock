@@ -112,7 +112,7 @@ dependencies = [
  "rayon",
  "solana-bls-signatures",
  "solana-signer-store",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -145,7 +145,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-runtime",
  "solana-signer-store",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -186,7 +186,7 @@ dependencies = [
  "slab",
  "smallvec",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -203,7 +203,7 @@ dependencies = [
  "solana-signature",
  "solana-transaction",
  "solana-transaction-status",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -306,7 +306,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-runtime-transaction",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -335,7 +335,7 @@ dependencies = [
  "symlink",
  "tar",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
  "zstd",
 ]
@@ -398,7 +398,7 @@ dependencies = [
  "solana-tls-utils",
  "solana-transaction",
  "solana-validator-exit",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "wincode",
 ]
@@ -424,7 +424,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-short-vec",
  "solana-signer-store",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -445,7 +445,7 @@ dependencies = [
  "solana-net-utils",
  "solana-pubkey 4.4.0",
  "solana-tls-utils",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-util 0.7.20",
 ]
@@ -467,7 +467,7 @@ dependencies = [
  "crossbeam-queue",
  "libc",
  "log",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -612,7 +612,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2 0.6.5",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tracing",
  "web-time",
@@ -635,7 +635,7 @@ dependencies = [
  "rustls-pki-types",
  "rustls-platform-verifier",
  "slab",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tinyvec",
  "tracing",
  "web-time",
@@ -927,7 +927,7 @@ dependencies = [
  "nom",
  "num-traits",
  "rusticata-macros",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "time",
 ]
 
@@ -1113,7 +1113,7 @@ dependencies = [
  "object",
  "once_cell",
  "scopeguard",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -1181,7 +1181,7 @@ dependencies = [
  "bytes",
  "log",
  "object",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -1539,7 +1539,7 @@ dependencies = [
  "semver",
  "serde",
  "serde_json",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -2127,7 +2127,7 @@ version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "71958f69fb2de856c5dd51ac9377e986ca1aa5919f931bf5395a807277f889a0"
 dependencies = [
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -5006,7 +5006,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2 0.6.5",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tracing",
  "web-time",
@@ -5028,7 +5028,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tinyvec",
  "tracing",
  "web-time",
@@ -6129,7 +6129,7 @@ dependencies = [
  "spl-token-group-interface",
  "spl-token-interface",
  "spl-token-metadata-interface",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
  "zstd",
 ]
@@ -6218,7 +6218,7 @@ dependencies = [
  "solana-transaction-error 3.4.0",
  "spl-generic-token",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -6307,7 +6307,7 @@ dependencies = [
  "solana-transaction-context",
  "solana-transaction-error 3.4.0",
  "tarpc",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-serde",
  "wincode",
@@ -6427,7 +6427,7 @@ dependencies = [
  "solana-signature",
  "solana-signer 3.0.1",
  "subtle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
  "zeroize",
 ]
@@ -6457,7 +6457,7 @@ dependencies = [
  "ark-serialize 0.5.0",
  "bytemuck",
  "solana-define-syscall 5.2.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -6574,7 +6574,7 @@ dependencies = [
  "solana-seed-phrase",
  "solana-signature",
  "solana-signer 3.0.1",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "uriparse",
  "url 2.5.9",
 ]
@@ -6606,7 +6606,7 @@ dependencies = [
  "solana-seed-phrase",
  "solana-signature",
  "solana-signer 3.0.1",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "uriparse",
  "url 2.5.9",
 ]
@@ -6857,7 +6857,7 @@ dependencies = [
  "solana-net-utils",
  "solana-time-utils",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -6993,7 +6993,7 @@ dependencies = [
  "sys-info",
  "sysctl",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tikv-jemalloc-ctl",
  "tokio",
  "tokio-util 0.7.20",
@@ -7049,7 +7049,7 @@ dependencies = [
  "curve25519-dalek 4.1.3",
  "solana-define-syscall 5.2.0",
  "subtle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -7154,7 +7154,7 @@ dependencies = [
  "solana-signature",
  "solana-transaction",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -7235,7 +7235,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-sdk-ids",
  "solana-system-interface 3.3.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -7260,7 +7260,7 @@ dependencies = [
  "solana-system-transaction",
  "solana-transaction",
  "spl-memo-interface",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "wincode",
 ]
@@ -7369,7 +7369,7 @@ dependencies = [
  "solana-genesis-config",
  "solana-hash 4.7.0",
  "solana-rpc-client",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -7414,7 +7414,7 @@ dependencies = [
  "solana-signature",
  "solana-transaction",
  "solana-transaction-status",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -7474,7 +7474,7 @@ dependencies = [
  "solana-vote-program",
  "solana-wincode-varint",
  "static_assertions",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -7788,7 +7788,7 @@ dependencies = [
  "strum",
  "tar",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-stream",
  "trees",
@@ -7896,7 +7896,7 @@ dependencies = [
  "solana-cluster-type",
  "solana-sha256-hasher",
  "solana-time-utils",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -7933,7 +7933,7 @@ dependencies = [
  "socket2 0.6.5",
  "solana-serde",
  "solana-svm-type-overrides",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "url 2.5.9",
 ]
@@ -8068,7 +8068,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-runtime",
  "solana-transaction",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -8092,7 +8092,7 @@ dependencies = [
  "light-poseidon 0.2.0",
  "light-poseidon 0.4.0",
  "solana-define-syscall 4.0.1",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -8268,7 +8268,7 @@ dependencies = [
  "solana-sysvar 4.3.0",
  "solana-sysvar-id",
  "solana-transaction-context",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -8332,7 +8332,7 @@ dependencies = [
  "solana-vote-program",
  "spl-generic-token",
  "spl-memo-interface",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -8371,7 +8371,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-rpc-client-types",
  "solana-signature",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-stream",
  "tokio-tungstenite",
@@ -8401,7 +8401,7 @@ dependencies = [
  "solana-streamer",
  "solana-tls-utils",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -8434,7 +8434,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-signature",
  "solana-signer 3.0.1",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "trezor-client",
  "uriparse",
 ]
@@ -8556,7 +8556,7 @@ dependencies = [
  "spl-token-2022-interface 3.1.2",
  "spl-token-interface",
  "stream-cancel",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-util 0.7.20",
  "wincode",
@@ -8622,7 +8622,7 @@ dependencies = [
  "solana-signer 3.0.1",
  "solana-transaction-error 3.4.0",
  "solana-transaction-status-client-types",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -8639,7 +8639,7 @@ dependencies = [
  "solana-pubkey 4.4.0",
  "solana-rpc-client",
  "solana-sdk-ids",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -8665,7 +8665,7 @@ dependencies = [
  "solana-transaction-error 3.4.0",
  "solana-transaction-status-client-types",
  "solana-version",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -8796,7 +8796,7 @@ dependencies = [
  "strum",
  "strum_macros",
  "tempfile",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -8842,7 +8842,7 @@ dependencies = [
  "log",
  "rand 0.8.8",
  "rustc-demangle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "winapi",
 ]
 
@@ -8881,7 +8881,7 @@ dependencies = [
  "solana-time-utils",
  "solana-transaction",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -8926,7 +8926,7 @@ checksum = "ce0d2e8d53946f04e789476d6c407e4997b7fb412483df5fc10c075c65cb2edf"
 dependencies = [
  "k256",
  "solana-define-syscall 5.2.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -9219,7 +9219,7 @@ dependencies = [
  "solana-transaction",
  "solana-transaction-error 3.4.0",
  "solana-transaction-status",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tonic",
  "tonic-prost",
@@ -9248,7 +9248,7 @@ dependencies = [
  "solana-transaction-context",
  "solana-transaction-error 3.4.0",
  "solana-transaction-status",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tonic-prost-build",
  "wincode",
 ]
@@ -9285,7 +9285,7 @@ dependencies = [
  "solana-time-utils",
  "solana-tls-utils",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-util 0.7.20",
 ]
@@ -9330,7 +9330,7 @@ dependencies = [
  "solana-transaction-context",
  "solana-transaction-error 3.4.0",
  "spl-generic-token",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -9439,7 +9439,7 @@ dependencies = [
  "solana-svm-type-overrides",
  "solana-sysvar-id",
  "solana-transaction-context",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -9695,7 +9695,7 @@ dependencies = [
  "solana-signer 3.0.1",
  "solana-transaction",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "wincode",
 ]
@@ -9727,7 +9727,7 @@ dependencies = [
  "solana-streamer",
  "solana-time-utils",
  "solana-tls-utils",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-util 0.7.20",
 ]
@@ -9836,7 +9836,7 @@ dependencies = [
  "spl-token-group-interface",
  "spl-token-interface",
  "spl-token-metadata-interface",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -9860,7 +9860,7 @@ dependencies = [
  "solana-transaction",
  "solana-transaction-context",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -9908,7 +9908,7 @@ dependencies = [
  "solana-system-transaction",
  "solana-time-utils",
  "solana-transaction-error 3.4.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -10015,7 +10015,7 @@ dependencies = [
  "solana-svm-transaction",
  "solana-transaction",
  "solana-vote-interface",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode",
 ]
 
@@ -10174,7 +10174,7 @@ dependencies = [
  "solana-signature",
  "solana-signer 3.0.1",
  "subtle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wasm-bindgen",
  "zeroize",
 ]
@@ -10208,7 +10208,7 @@ dependencies = [
  "solana-zk-elgamal-proof-interface 0.1.3",
  "solana-zk-sdk-pod",
  "subtle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "zeroize",
 ]
 
@@ -10242,7 +10242,7 @@ dependencies = [
  "solana-zk-elgamal-proof-interface 1.0.0",
  "solana-zk-sdk-pod",
  "subtle",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "zeroize",
 ]
 
@@ -10256,7 +10256,7 @@ dependencies = [
  "bytemuck",
  "bytemuck_derive",
  "solana-nullable",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10394,7 +10394,7 @@ dependencies = [
  "num_enum",
  "solana-program-error",
  "solana-zero-copy",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10423,7 +10423,7 @@ dependencies = [
  "solana-pubkey 3.0.0",
  "solana-zero-copy",
  "solana-zk-sdk 4.0.0",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10438,7 +10438,7 @@ dependencies = [
  "solana-msg",
  "solana-program-error",
  "spl-program-error-derive",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10471,7 +10471,7 @@ dependencies = [
  "solana-pubkey 3.0.0",
  "solana-rent 3.0.0",
  "solana-security-txt",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10493,7 +10493,7 @@ dependencies = [
  "spl-discriminator",
  "spl-list-view",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10565,7 +10565,7 @@ dependencies = [
  "spl-token-group-interface",
  "spl-token-metadata-interface",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10596,7 +10596,7 @@ dependencies = [
  "spl-token-group-interface",
  "spl-token-metadata-interface",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10641,7 +10641,7 @@ dependencies = [
  "spl-token-interface",
  "spl-token-metadata-interface",
  "spl-transfer-hook-interface 2.1.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -10673,7 +10673,7 @@ dependencies = [
  "solana-sdk-ids",
  "solana-zk-elgamal-proof-interface 0.1.3",
  "solana-zk-sdk-pod",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10695,7 +10695,7 @@ dependencies = [
  "solana-sdk-ids",
  "solana-zk-elgamal-proof-interface 1.0.0",
  "solana-zk-sdk-pod",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10708,7 +10708,7 @@ dependencies = [
  "solana-zk-elgamal-proof-interface 1.0.0",
  "solana-zk-sdk 8.1.0",
  "solana-zk-sdk-pod",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10727,7 +10727,7 @@ dependencies = [
  "solana-program-error",
  "solana-zero-copy",
  "spl-discriminator",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10747,7 +10747,7 @@ dependencies = [
  "solana-program-pack",
  "solana-pubkey 3.0.0",
  "solana-sdk-ids",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10767,7 +10767,7 @@ dependencies = [
  "solana-program-error",
  "spl-discriminator",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10849,7 +10849,7 @@ dependencies = [
  "spl-program-error",
  "spl-tlv-account-resolution",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -10876,7 +10876,7 @@ dependencies = [
  "spl-program-error",
  "spl-tlv-account-resolution",
  "spl-type-length-value",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -10893,7 +10893,7 @@ dependencies = [
  "solana-program-error",
  "solana-zero-copy",
  "spl-discriminator",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
 ]
 
 [[package]]
@@ -11049,7 +11049,7 @@ dependencies = [
  "byteorder",
  "enum-as-inner",
  "libc",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "walkdir",
 ]
 
@@ -11159,11 +11159,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.24"
+version = "2.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
+checksum = "ea02127266918ef4da7ab8c4599b7fbd21e7bc6627fc2454b9834b3a17cfb7c6"
 dependencies = [
- "thiserror-impl 2.0.24",
+ "thiserror-impl 2.0.27",
 ]
 
 [[package]]
@@ -11179,13 +11179,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.24"
+version = "2.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
+checksum = "8affb847cf9e2042115052c2c7103652ebffd3a83225849e2434b0266e7a0e1f"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.9",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -11627,7 +11628,7 @@ dependencies = [
  "hex",
  "protobuf",
  "rusb",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "tracing",
 ]
 
@@ -11652,7 +11653,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "sha1",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "utf-8",
  "webpki-roots 0.26.11",
 ]
@@ -12068,7 +12069,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "smallvec",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "wincode-derive",
 ]
 
@@ -12468,7 +12469,7 @@ dependencies = [
  "nom",
  "oid-registry",
  "rusticata-macros",
- "thiserror 2.0.24",
+ "thiserror 2.0.27",
  "time",
 ]
 
